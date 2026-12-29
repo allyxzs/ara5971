@@ -1,0 +1,33 @@
+{
+ "n": 5971,
+ "name": "Coffee, Sugarcane & Cash Crops Organizer",
+ "function": "Record of coffee harvest and drying",
+ "palette": "#48bfe3",
+ "layout": "field",
+ "port": 59710,
+ "defaults": [
+  44.0,
+  11.0,
+  2.0,
+  10.0
+ ],
+ "result": [
+  33.0,
+  3.3,
+  31.0,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (cash crop tasks)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 104 V40 M60 58 q-24-2-30-24 q22 0 30 24 M60 48 q22-4 28-24 q-20 2-28 24\" fill=\"none\" stroke=\"#48bfe3\" stroke-width=\"6\" stroke-linejoin=\"round\"/><circle cx=\"44\" cy=\"82\" r=\"7\" fill=\"#48bfe3\"/><circle cx=\"76\" cy=\"82\" r=\"7\" fill=\"#48bfe3\"/><path d=\"M28 104 h64\" stroke=\"#48bfe3\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
