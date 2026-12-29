@@ -1,0 +1,10 @@
+name: ara5971
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Coffee, Sugarcane & Cash Crops Organizer — Record of coffee harvest and drying (ARA 5971, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5971:
+    main: src/main.cr
